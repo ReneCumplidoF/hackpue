@@ -1,0 +1,10 @@
+# API de Google Gemini
+google-genai>=0.3.0
+
+# Procesamiento de audio
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Dependencias adicionales que librosa necesita
+numpy>=1.21.0
+scipy>=1.7.0
